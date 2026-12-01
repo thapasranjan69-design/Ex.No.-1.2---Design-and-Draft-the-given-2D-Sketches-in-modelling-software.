@@ -9,7 +9,7 @@
  3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-##PROCEDURE
+## PROCEDURE
  ### STEP 1: SET UP REFERENCE AXES & BASE GRID
 
 1. Draw the main vertical and horizontal centerlines so that they cross at the origin (0, 0).
