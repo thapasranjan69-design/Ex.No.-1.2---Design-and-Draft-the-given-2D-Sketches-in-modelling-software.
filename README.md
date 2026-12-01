@@ -22,6 +22,8 @@
    - Middle-right: (70, 0), which is 20 mm further right of x = +50.
    - Bottom-left: (-50, -60)
    - Bottom-right: (50, -60)
+   - <img width="765" height="639" alt="image" src="https://github.com/user-attachments/assets/91b57deb-a588-41c7-8c98-97b1f4e80bde" />
+
 
 ### STEP 2: DRAW CENTRAL GEOMETRY
 
@@ -32,7 +34,8 @@
    - Draw vertical parallel offset lines at x = ±3 through the centre (a total gap width of 6 mm).
    - Construct 6 radial slots (spokes) in the ring between R21 and R32.
 
-![Central Geometry](images/page-2-figure-1.png)
+<img width="705" height="585" alt="image" src="https://github.com/user-attachments/assets/ac2be437-cb6c-4a31-a155-cd6140c93f03" />
+
 
 ### STEP 3: CONSTRUCT OUTER CIRCULAR FEATURES
 
@@ -40,8 +43,6 @@
 2. Outer bosses:
    - At top-left (-50, 60), top-right (50, 60), bottom-left (-50, -60) and bottom-right (50, -60), draw outer arcs of radius R21.
    - At middle-left (-70, 0) and middle-right (70, 0), draw outer concentric circles of radius R20.
-
-![Outer Circular Features](images/page-3-figure-1.png)
 
 ### STEP 4: CONNECT TANGENT LINES & FILLETS
 
@@ -55,32 +56,22 @@
    - Create internal tangent fillets of radius R20 joining the top-left arc (R21) and the top-right arc (R21), resting smoothly against the central R40 boundary.
    - Create identical R20 internal fillets at the bottom, joining the bottom-left arc (R21) and the bottom-right arc (R21).
 
-![Tangent Lines and Fillets](images/page-4-figure-1.png)
+<img width="862" height="609" alt="image" src="https://github.com/user-attachments/assets/617f4699-7408-464f-847f-28e98ce14e0f" />
+
 
 ### STEP 5: FINAL CLEANUP & DIMENSIONING
 
 1. Trim all the overlapping construction geometry so that only a clean outer boundary and the inner features remain.
 2. Add the centerlines, dimensions, hatch/shading and radius annotations so the sketch matches the technical drawing.
 
-![Final Technical Drawing](images/page-5-figure-1.png)
-
-![Final Fusion 360 Sketch](images/page-5-figure-2.png)
-
- 
-
- 
  
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ### OUTPUT
-
-![Final Technical Drawing](images/page-5-figure-1.png)
-
-![Final Fusion 360 Sketch](images/page-5-figure-2.png)
+<img width="836" height="652" alt="image" src="https://github.com/user-attachments/assets/fe366adb-ba3f-4e25-a444-422d6a94ce52" />
+<img width="1085" height="763" alt="image" src="https://github.com/user-attachments/assets/11177d41-f271-41e3-98e9-a810f15975e5" />
 
 
- 
- 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
